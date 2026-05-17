@@ -1,3 +1,14 @@
+---
+title: CodeAtlas Enterprise
+emoji: 🗺️
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+pinned: false
+license: mit
+short_description: IBM Bob-Powered Engineering Intelligence Platform
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:38bdf8&height=200&section=header&text=🗺️%20CodeAtlas%20Enterprise&fontSize=42&fontColor=e0f2fe&animation=fadeIn&fontAlignY=35&desc=IBM%20Bob-Powered%20Engineering%20Intelligence&descSize=16&descColor=7dd3fc&descAlignY=55">
