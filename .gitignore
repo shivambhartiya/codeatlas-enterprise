@@ -7,7 +7,7 @@ dist/
 build/
 venv/
 .venv/
-*.env
+.env*
 
 # Node
 node_modules/
