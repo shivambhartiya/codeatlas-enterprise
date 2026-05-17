@@ -1,0 +1,13 @@
+.tools/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+cloned_repos/
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.env
+*.log
+.DS_Store
+Thumbs.db

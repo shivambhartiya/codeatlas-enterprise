@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+*.env
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project
+cloned_repos/
+*.log
+.tools/
+
+# Binary assets (HF Spaces rejects non-xet binaries)
+docs/*.png
+logs/*.png
+*.ico
